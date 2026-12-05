@@ -1,19 +1,25 @@
 <map id="easynav_sensors/include/easynav_sensors/types/PointPerception.hpp" name="easynav_sensors/include/easynav_sensors/types/PointPerception.hpp">
-<area shape="rect" id="Node000001" title="Defines data structures and utilities for representing and processing point&#45;based sensor perceptions." alt="" coords="712,5,879,61"/>
+<area shape="rect" id="Node000001" title="Defines data structures and utilities for representing and processing point&#45;based sensor perceptions." alt="" coords="986,5,1154,61"/>
 <area shape="rect" id="Node000002" href="$SensorsNode_8cpp.html" title="Implementation of the SensorsNode class." alt="" coords="5,116,239,157"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="697,49,491,75,250,112,214,118,213,113,250,106,490,70,696,43"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="971,43,650,66,450,86,250,112,211,118,210,113,250,106,450,81,649,61,971,37"/>
 <area shape="rect" id="Node000003" href="$PointPerception_8cpp.html" title=" " alt="" coords="263,109,424,165"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="697,56,437,112,425,115,424,110,436,106,696,50"/>
-<area shape="rect" id="Node000004" href="$perceptions__tests_8cpp.html" title=" " alt="" coords="448,116,604,157"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="710,69,579,118,577,113,708,64"/>
-<area shape="rect" id="Node000005" href="$plugin__tests_8cpp.html" title="Tests that verify the pluginlib plugin registration, loading, and correctness of all built&#45;in Percept..." alt="" coords="628,116,784,157"/>
-<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="763,75,725,118,721,115,759,71"/>
-<area shape="rect" id="Node000006" href="$pointperceptionsops__tests_8cpp.html" title=" " alt="" coords="808,109,964,165"/>
-<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="832,71,864,107,860,110,828,75"/>
-<area shape="rect" id="Node000007" href="$sensors__lifecycle__tests_8cpp.html" title=" " alt="" coords="988,116,1173,157"/>
-<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="887,64,1026,113,1024,118,885,69"/>
-<area shape="rect" id="Node000008" href="$sensors__node__tests_8cpp.html" title=" " alt="" coords="1198,116,1364,157"/>
-<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="895,48,1034,74,1187,106,1214,113,1212,118,1185,112,1033,79,894,54"/>
-<area shape="rect" id="Node000009" href="$SystemNode_8cpp.html" title="Implementation of the SystemNode class." alt="" coords="1388,116,1613,157"/>
-<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="895,42,1116,68,1376,106,1413,113,1412,118,1375,112,1115,74,894,47"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="971,44,727,67,582,87,437,112,425,114,424,109,436,106,581,81,726,62,970,39"/>
+<area shape="rect" id="Node000004" href="$perception__handlers__tests_8cpp.html" title="The perception handlers other than points (IMU, GNSS, odometry, detections, image): they reject wrong..." alt="" coords="448,109,604,165"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="971,50,805,75,617,112,605,115,603,109,616,106,804,70,971,45"/>
+<area shape="rect" id="Node000005" href="$perceptions__tests_8cpp.html" title=" " alt="" coords="628,116,784,157"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="972,63,797,112,773,119,772,113,796,106,971,58"/>
+<area shape="rect" id="Node000006" href="$plugin__tests_8cpp.html" title="Tests that verify the pluginlib plugin registration, loading, and correctness of all built&#45;in Percept..." alt="" coords="808,116,964,157"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="1009,71,923,118,920,114,1006,67"/>
+<area shape="rect" id="Node000007" href="$point__perception__trigger__tests_8cpp.html" title="PointPerception sets new_data only when the visible perception changes: reads (integrate_pending_perc..." alt="" coords="988,109,1152,165"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="1073,77,1073,108,1067,108,1067,77"/>
+<area shape="rect" id="Node000008" href="$pointperceptionsops__tests_8cpp.html" title=" " alt="" coords="1176,109,1332,165"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="1134,67,1206,106,1203,111,1131,71"/>
+<area shape="rect" id="Node000009" href="$sensors__data__age__tests_8cpp.html" title="SensorsNode: perceptions older than &quot;forget_time&quot; are invalidated and reported." alt="" coords="1356,116,1547,157"/>
+<area shape="poly" id="edge8_Node000001_Node000009" title=" " alt="" coords="1169,58,1378,113,1377,119,1168,63"/>
+<area shape="rect" id="Node000010" href="$sensors__lifecycle__tests_8cpp.html" title=" " alt="" coords="1571,116,1756,157"/>
+<area shape="poly" id="edge9_Node000001_Node000010" title=" " alt="" coords="1169,44,1351,70,1560,106,1591,113,1590,119,1559,112,1350,75,1168,49"/>
+<area shape="rect" id="Node000011" href="$sensors__node__tests_8cpp.html" title=" " alt="" coords="1780,116,1946,157"/>
+<area shape="poly" id="edge10_Node000001_Node000011" title=" " alt="" coords="1169,37,1441,60,1605,80,1769,106,1800,113,1798,119,1768,112,1605,85,1440,65,1169,43"/>
+<area shape="rect" id="Node000012" href="$SystemNode_8cpp.html" title="Implementation of the SystemNode class." alt="" coords="1971,116,2196,157"/>
+<area shape="poly" id="edge11_Node000001_Node000012" title=" " alt="" coords="1169,36,1519,59,1738,79,1958,106,1998,113,1997,119,1958,112,1738,84,1518,64,1169,41"/>
 </map>

@@ -1,6 +1,7 @@
 var searchData=
 [
-  ['handler_5flist_5f_0',['handler_list_',['../classeasynav_1_1SensorsNode.html#ad18a77ce454474ea2d382022a9703d92',1,'easynav::SensorsNode']]],
-  ['has_5fvalue_1',['has_value',['../structeasynav_1_1CircularBuffer_1_1DebugSlotView.html#a9dfa744f0c79dc3f439d054cc3878eaa',1,'easynav::CircularBuffer::DebugSlotView']]],
-  ['height_2',['height',['../structeasynav_1_1GoalManager_1_1GoalTolerance.html#a89f6abd564014faeff7cd20c340a9c7d',1,'easynav::GoalManager::GoalTolerance']]]
+  ['footprint_0',['footprint',['../structeasynav_1_1RobotGeometry.html#a2b5e04dff4951cb8bc060b4ffb1e21a4',1,'easynav::RobotGeometry::footprint'],['../structRobotGeometry.html#a2b5e04dff4951cb8bc060b4ffb1e21a4',1,'RobotGeometry::footprint']]],
+  ['frame_1',['frame',['../structeasynav_1_1PointPerceptionBufferType.html#abe60a2ebe324a7ec86e5bd0024febf2e',1,'easynav::PointPerceptionBufferType']]],
+  ['frame_5fid_2',['frame_id',['../classeasynav_1_1PerceptionBase.html#aee63db9a1c81df1506964242aacdac88',1,'easynav::PerceptionBase']]],
+  ['fresh_3',['fresh',['../structeasynav_1_1VelocityMux_1_1Selection.html#aef42fcb791445fa8243dd66639d7c40e',1,'easynav::VelocityMux::Selection::fresh'],['../structVelocityMux_1_1Selection.html#aef42fcb791445fa8243dd66639d7c40e',1,'VelocityMux::Selection::fresh']]]
 ];
